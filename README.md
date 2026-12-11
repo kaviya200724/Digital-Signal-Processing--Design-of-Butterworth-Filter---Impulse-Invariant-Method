@@ -17,7 +17,12 @@ Step 5: Plot the magnitude spectrum with x-label and y-label with suitable title
 Step 6: Terminate the program.
 
 ## PROGRAM:
+<img width="1119" height="1280" alt="image" src="https://github.com/user-attachments/assets/be4f7073-ac16-4dcb-98a5-27757e92d69f" />
+
+<img width="1008" height="1280" alt="image" src="https://github.com/user-attachments/assets/029acb79-2c25-4814-bf94-f8e0ea0018d9" />
 
 ## OUTPUT:
+<img width="1917" height="1005" alt="image" src="https://github.com/user-attachments/assets/a70cf55f-1b7f-49f9-9917-0e36f75ead15" />
 
 ## RESULT:
+<img width="1152" height="422" alt="image" src="https://github.com/user-attachments/assets/2bbb080f-ea75-4ff7-96f9-b6ac51b1c468" />
